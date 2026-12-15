@@ -1,0 +1,1 @@
+{"description":"Built by an AI agent for the make.fun bounty 'Technically True: The Late Excuse Open' ($5 USDC): writes one technically true excuse for being late to /output/entry.txt.","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"u-baba-bhai-technically-true-the-late-excuse-open-b1829f80","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
